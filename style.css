@@ -60,3 +60,7 @@
 .demo-scene-enter .demo-scene-copy,.demo-scene-enter .demo-mock{animation:demoFade .45s ease both}@keyframes demoFade{from{opacity:.35;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:700px){.demo-video-section{padding:58px 15px}.demo-video-heading{align-items:start;flex-direction:column}.demo-screen-body{grid-template-columns:1fr;gap:20px;padding:25px 18px}.demo-scene-copy{max-width:none}.demo-mock{min-height:185px}.demo-screen-bottom{align-items:flex-start;flex-direction:column}.demo-controls{width:100%;justify-content:space-between}.demo-controls button{padding:8px 10px}.demo-duration{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.demo-scene-enter .demo-scene-copy,.demo-scene-enter .demo-mock{animation:none}.demo-progress i{transition:none}}
+
+/* Homepage value proposition */
+.hero h1.hero-value{font-size:clamp(27px,3.3vw,39px);line-height:1.55;letter-spacing:0;margin:23px 0 18px;color:var(--text)}
+@media(max-width:600px){.hero h1.hero-value{font-size:29px;line-height:1.55}}
