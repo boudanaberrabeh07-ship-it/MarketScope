@@ -1,17 +1,19 @@
-# MarketScope
+# MarketScope — Algeria
 
-Arabic-first landing page prototype for an ecommerce competitor intelligence product.
+Arabic-first competitor research workspace focused on the Algerian ecommerce market.
 
-## Files
-- `index.html`: landing page and sample dashboard
-- `style.css`: responsive dark visual system
-- `app.js`: interactive demo search
+## Current MVP
+- Search shortcuts for general web results and public pages indexed from Ouedkniss, Facebook, and Instagram.
+- Manual competitor capture: store name, source URL, wilaya, price in DZD, offer, notes, and capture timestamp.
+- Local dashboard with competitor count, recorded-price count, average recorded price, and represented wilayas.
+- Filter by wilaya and export captured records to CSV.
+- Data is stored in the current browser using localStorage. It is not synchronized between devices.
 
-## Important product status
-This repository currently contains a **front-end prototype only**. Search results are explicitly illustrative sample data. It does not yet crawl stores, retrieve live competitor prices, analyze advertising libraries, or provide verified traffic metrics.
+## Data integrity
+This version does **not** scrape websites, verify offers, or retrieve live prices automatically. Search shortcuts open public search results; the user reviews each result and records verified details. Each record retains its source URL and capture date. Do not treat missing prices as zero or manually entered data as independently verified.
 
-## Run locally
-Open `index.html` in a browser, or publish the repository with GitHub Pages.
+## Run / deploy
+Open `index.html` or publish the repository with GitHub Pages.
 
-## Next development phase
-Build a compliant data acquisition layer using permitted public sources/APIs, source attribution and timestamps, competitor matching, price/offer normalization, and a backend for saved research. Do not represent estimates or sample values as verified facts.
+## Next engineering phase
+Add a server-side ingestion layer using permitted APIs or licensed sources, deduplication and entity matching, periodic price snapshots, user accounts, and cloud persistence. A static GitHub Pages site cannot securely hold API secrets or reliably bypass third-party CORS restrictions.
