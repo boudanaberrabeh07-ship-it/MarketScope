@@ -16,3 +16,18 @@
 /* Dark-blue signup button */
 #signupBtn{background:#102b50;border:1px solid #28558a;color:#f4f6fb}
 #signupBtn:hover{background:#163b6b;border-color:#3b70ad}
+
+/* Force the Create Account button to use the dark-blue brand color */
+.account-card .account-actions button#signupBtn,
+.account-card .account-actions #signupBtn.btn,
+#signupBtn {
+  background-color: #102b50 !important;
+  background-image: none !important;
+  border: 1px solid #28558a !important;
+  color: #ffffff !important;
+}
+.account-card .account-actions button#signupBtn:hover,
+#signupBtn:hover {
+  background-color: #163b6b !important;
+  border-color: #3b70ad !important;
+}
