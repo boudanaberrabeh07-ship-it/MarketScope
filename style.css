@@ -12,3 +12,7 @@
 #paymentForm label{display:block;font-size:12px;color:#dbe2ed;margin:12px 0}#paymentReference{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid var(--line);border-radius:9px;background:#0b1425;color:#fff;font:inherit;direction:ltr;text-align:left}
 .payment-history{margin-top:18px;color:var(--muted);font-size:12px}.payment-history>b{display:block;color:var(--text);margin-bottom:8px}.payment-history p{padding:9px 0;border-top:1px solid var(--line);margin:0}
 @media(max-width:600px){.ccp-details{grid-template-columns:1fr}.payment-panel{padding:15px}}
+
+/* Dark-blue signup button */
+#signupBtn{background:#102b50;border:1px solid #28558a;color:#f4f6fb}
+#signupBtn:hover{background:#163b6b;border-color:#3b70ad}
