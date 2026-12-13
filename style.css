@@ -64,3 +64,7 @@
 /* Homepage value proposition */
 .hero h1.hero-value{font-size:clamp(27px,3.3vw,39px);line-height:1.55;letter-spacing:0;margin:23px 0 18px;color:var(--text)}
 @media(max-width:600px){.hero h1.hero-value{font-size:29px;line-height:1.55}}
+
+.hero h1.hero-value{font-weight:400}
+.hero h1.hero-value strong{font-weight:700;color:var(--text)}
+.hero h1.hero-value .hero-value-rest{font-weight:400}
