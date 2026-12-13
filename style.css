@@ -4,3 +4,11 @@
 
 /* Account and authentication */
 .account-section{padding-top:65px;padding-bottom:45px}.account-card{max-width:560px;margin:28px auto 0;padding:25px;background:var(--panel);border:1px solid rgba(233,185,94,.22);border-radius:15px}.account-card label{display:block;color:#dbe2ed;font-size:13px;margin:14px 0}.account-card input{display:block;width:100%;margin-top:7px;padding:12px 13px;border:1px solid var(--line);border-radius:9px;background:#0b1425;color:#fff;font:inherit;direction:ltr;text-align:left}.account-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.account-message,.account-status p{color:var(--muted);font-size:13px}.account-message.error{color:#ff9b9b}.account-message.success{color:var(--green)}.account-status{padding:12px 0}.account-status b{direction:ltr;display:block;color:var(--gold)}#workspace.locked{opacity:.55;pointer-events:none;filter:grayscale(.3)}@media(max-width:600px){.account-card{padding:18px}.account-actions .btn{width:100%}}
+
+/* Annual CCP payment */
+.payment-panel{margin-top:20px;padding:20px;border:1px solid rgba(233,185,94,.25);border-radius:12px;background:#0d1728}
+.payment-panel h3{margin:0 0 8px}.annual-price{display:flex;align-items:baseline;gap:12px;margin:12px 0}.annual-price strong{font-size:27px;color:var(--gold)}.annual-price span,.payment-panel>p,.ccp-details small{color:var(--muted);font-size:12px}
+.ccp-details{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.ccp-details>div{padding:13px;background:#111a2d;border:1px solid var(--line);border-radius:9px}.ccp-details small,.ccp-details b{display:block}.ccp-details b{direction:ltr;text-align:right;margin-top:5px;font-size:14px}.copy-btn{margin-top:8px;border:0;background:none;color:var(--gold);font:inherit;font-size:11px;cursor:pointer}
+#paymentForm label{display:block;font-size:12px;color:#dbe2ed;margin:12px 0}#paymentReference{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid var(--line);border-radius:9px;background:#0b1425;color:#fff;font:inherit;direction:ltr;text-align:left}
+.payment-history{margin-top:18px;color:var(--muted);font-size:12px}.payment-history>b{display:block;color:var(--text);margin-bottom:8px}.payment-history p{padding:9px 0;border-top:1px solid var(--line);margin:0}
+@media(max-width:600px){.ccp-details{grid-template-columns:1fr}.payment-panel{padding:15px}}
