@@ -16,6 +16,28 @@
 <div class="hero-actions"><a class="btn primary" href="#search">ابدأ التجربة <span>←</span></a><a class="btn secondary" href="#how">اكتشف كيف يعمل</a></div><div class="trust-line"><span>◈</span> مصمم لأصحاب المتاجر وبائعي التجارة الإلكترونية</div></div>
 <div class="hero-visual"><div class="glow"></div><div class="mock-window"><div class="window-top"><div class="dots"><b></b><b></b><b></b></div><span>MarketScope / نظرة عامة</span><span class="live-dot">● DEMO</span></div><div class="mock-content"><div class="mock-heading"><div><small>تحليل السوق</small><h3>نظرة على المنافسين</h3></div><span class="pill">بيانات توضيحية</span></div><div class="metric-grid"><div class="metric"><small>متاجر في العينة</small><strong>12</strong><em>مثال توضيحي</em></div><div class="metric"><small>نطاق الأسعار</small><strong>1,900–4,500</strong><em>دج · مثال</em></div><div class="metric"><small>أنماط العروض</small><strong>04</strong><em>مثال توضيحي</em></div></div><div class="chart-card"><div class="chart-title">مقارنة سعرية توضيحية <span>عينة افتراضية</span></div><div class="bars"><div><i style="height:48%"></i><small>متجر A</small></div><div><i style="height:76%"></i><small>متجر B</small></div><div><i style="height:60%"></i><small>متجر C</small></div><div><i style="height:91%"></i><small>متجرك</small></div><div><i style="height:37%"></i><small>متجر D</small></div></div></div><div class="insight"><span>✦</span><div><b>فرصة تستحق الاختبار</b><small>قارن قيمة الحزمة مع السعر قبل خفض السعر الأساسي.</small></div></div></div></div>
 </section>
+
+<section class="demo-video-section" id="demo-video" aria-label="شرح طريقة عمل MarketScope">
+  <div class="demo-video-inner">
+    <div class="demo-video-heading">
+      <div><div class="section-kicker">شاهد كيف يعمل</div><h2>جولة سريعة داخل MarketScope</h2><p>شرح مرئي مبسط لخطوات البحث وتنظيم المنافسين.</p></div>
+      <span class="demo-duration">شرح تفاعلي · 45 ثانية</span>
+    </div>
+    <div class="demo-player" id="demoPlayer">
+      <div class="demo-screen-top"><span class="demo-brand"><b>M</b> Market<span>Scope</span></span><span class="demo-step-counter" id="demoCounter">01 / 05</span></div>
+      <div class="demo-screen-body">
+        <div class="demo-scene-copy"><span class="demo-scene-tag" id="demoTag">الخطوة الأولى</span><h3 id="demoTitle">ابدأ باسم المنتج</h3><p id="demoDescription">اكتب المنتج الذي تريد دراسة المنافسة حوله وحدد السوق الجزائري.</p><div class="demo-progress"><i id="demoProgress"></i></div></div>
+        <div class="demo-mock" id="demoMock">
+          <div class="demo-mock-bar"><span></span><span></span><span></span><b>مساحة البحث</b></div>
+          <div class="demo-mock-content" id="demoMockContent"><small>ما المنتج الذي تريد البحث عنه؟</small><div class="demo-search-field">عطور رجالية <b>بحث ←</b></div><div class="demo-chip-row"><i>الجزائر</i><i>كل الولايات</i></div></div>
+        </div>
+      </div>
+      <div class="demo-screen-bottom"><span id="demoStatus">اضغط تشغيل لمشاهدة الجولة</span><div class="demo-controls"><button type="button" id="demoRestart" aria-label="إعادة من البداية">↺</button><button type="button" id="demoPlay" class="demo-play-btn">▶ تشغيل الجولة</button><button type="button" id="demoNext" aria-label="الخطوة التالية">التالي ←</button></div></div>
+    </div>
+    <p class="demo-disclaimer">هذه محاكاة توضيحية لخطوات الاستخدام، وليست تسجيلًا مباشرًا لبيانات أو نتائج حقيقية.</p>
+  </div>
+</section>
+
 <section class="search-section" id="search">
 <div class="section-kicker">السوق الجزائري</div><h2>ابحث عن منافسيك في الجزائر</h2>
 <p>اكتب اسم المنتج وحدد الولاية، ثم افتح مصادر البحث العامة واجمع بيانات المنافسين التي تتحقق منها بنفسك.</p>
@@ -75,4 +97,35 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="app.js"></script>
 <script src="auth.js"></script>
+
+<script>
+(()=>{
+ const scenes=[
+  {tag:"الخطوة الأولى",title:"ابدأ باسم المنتج",desc:"اكتب المنتج الذي تريد دراسة المنافسة حوله وحدد السوق الجزائري.",status:"تحديد المنتج والسوق",mock:'<small>ما المنتج الذي تريد البحث عنه؟</small><div class="demo-search-field">عطور رجالية <b>بحث ←</b></div><div class="demo-chip-row"><i>الجزائر</i><i>كل الولايات</i></div>'},
+  {tag:"الخطوة الثانية",title:"افتح مصادر اكتشاف المنافسين",desc:"انتقل إلى روابط البحث العامة للوصول إلى المتاجر والصفحات والإعلانات ذات الصلة.",status:"مصادر البحث المتاحة",mock:'<small>مصادر البحث</small><div class="demo-source-grid"><i>Google</i><i>Ouedkniss</i><i>Facebook</i><i>Instagram</i><i>TikTok</i><i>Meta Ads</i></div>'},
+  {tag:"الخطوة الثالثة",title:"سجّل المنافس الذي تحققت منه",desc:"أضف اسم المتجر ورابط المصدر والولاية والسعر والعرض بعد مراجعة المعلومات.",status:"تسجيل منافس جديد",mock:'<small>إضافة منافس</small><div class="demo-form-line">اسم المتجر <b>متجر النخبة</b></div><div class="demo-form-line">الولاية <b>الجزائر</b></div><div class="demo-form-line">السعر <b>4,500 دج</b></div>'},
+  {tag:"الخطوة الرابعة",title:"نظّم قاعدة منافسيك",desc:"احتفظ بسجلاتك في مساحة العمل، وصفِّ المنافسين حسب الولاية وراجع الأسعار المسجلة.",status:"تنظيم ومقارنة السجلات",mock:'<small>المنافسون المسجلون</small><div class="demo-table"><b>المتجر</b><b>الولاية</b><b>السعر</b><span>متجر النخبة</span><span>الجزائر</span><strong>4,500</strong><span>عالم العطور</span><span>وهران</span><strong>3,900</strong></div>'},
+  {tag:"الخطوة الخامسة",title:"حوّل البحث إلى قرار",desc:"قارن ما جمعته، لاحظ الفروقات، ثم صدّر سجلاتك بصيغة CSV لمتابعة التحليل.",status:"قرار مبني على معلومات منظمة",mock:'<small>ملخص مساحة العمل</small><div class="demo-summary"><div><b>02</b><span>منافسون مسجلون</span></div><div><b>02</b><span>ولايات ممثلة</span></div><div><b>CSV</b><span>تصدير البيانات</span></div></div>'}
+ ];
+ const $=id=>document.getElementById(id),player=$("demoPlayer");
+ if(!player)return;
+ let index=0,timer=null,playing=false;
+ function render(){
+  const s=scenes[index];
+  $("demoTag").textContent=s.tag;$("demoTitle").textContent=s.title;$("demoDescription").textContent=s.desc;
+  $("demoCounter").textContent=String(index+1).padStart(2,"0")+" / 05";
+  $("demoStatus").textContent=s.status;$("demoMockContent").innerHTML=s.mock;
+  $("demoProgress").style.width=((index+1)/scenes.length*100)+"%";
+  player.classList.remove("demo-scene-enter");void player.offsetWidth;player.classList.add("demo-scene-enter");
+  $("demoNext").textContent=index===scenes.length-1?"إعادة الجولة ↺":"التالي ←";
+ }
+ function stop(){if(timer)clearInterval(timer);timer=null;playing=false;$("demoPlay").textContent="▶ متابعة الجولة"}
+ function next(){index=(index+1)%scenes.length;render()}
+ function play(){if(playing){stop();return}if(index===scenes.length-1){index=0;render()}playing=true;$("demoPlay").textContent="Ⅱ إيقاف مؤقت";$("demoStatus").textContent="تعمل الجولة تلقائيًا…";timer=setInterval(()=>{if(index===scenes.length-1){stop();$("demoStatus").textContent="انتهت الجولة — يمكنك مشاهدتها مجددًا";return}next()},6500)}
+ $("demoPlay").addEventListener("click",play);
+ $("demoNext").addEventListener("click",()=>{stop();if(index===scenes.length-1)index=0;else index++;render()});
+ $("demoRestart").addEventListener("click",()=>{stop();index=0;render();$("demoStatus").textContent="بدأت الجولة من جديد"});
+ render();
+})();
+</script>
 </body></html>
