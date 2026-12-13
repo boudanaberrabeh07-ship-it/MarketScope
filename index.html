@@ -22,6 +22,17 @@
 <form id="searchForm" class="search-box"><span class="search-icon">⌕</span><input id="query" required minlength="2" placeholder="مثال: عطور رجالية، أحذية رياضية، أجهزة منزلية..." aria-label="اسم المنتج أو المجال"><button class="btn primary" type="submit" id="searchBtn">أنشئ روابط البحث <span>←</span></button></form>
 <div class="search-note">البحث يفتح مصادر عامة في تبويبات جديدة. لا يتم استخراج بيانات المواقع تلقائيًا في هذه النسخة.</div>
 <div id="results" class="results" aria-live="polite"></div></section>
+<section class="account-section section" id="account">
+<div class="center"><div class="section-kicker">حساب MarketScope</div><h2>أنشئ حسابك وابدأ تجربة 7 أيام</h2><p class="section-lead">سجّل الدخول للوصول إلى مساحة العمل ومتابعة حالة تجربتك.</p></div>
+<div class="account-card">
+<form id="authForm">
+<label>البريد الإلكتروني<input id="authEmail" type="email" autocomplete="email" required placeholder="name@example.com"></label>
+<label>كلمة المرور<input id="authPassword" type="password" autocomplete="current-password" minlength="8" required placeholder="8 أحرف على الأقل"></label>
+<div class="account-actions"><button class="btn primary" id="loginBtn" type="submit">تسجيل الدخول</button><button class="btn secondary" id="signupBtn" type="button">إنشاء حساب جديد</button></div>
+<p id="authMessage" class="account-message" role="status" aria-live="polite">أنشئ حسابًا واحدًا لتبدأ فترة التجربة المجانية.</p>
+</form>
+<div id="accountStatus" class="account-status" hidden><b id="accountEmail"></b><p id="trialStatus"></p><button class="btn secondary" id="logoutBtn" type="button">تسجيل الخروج</button></div>
+</div></section>
 <section class="workspace section" id="workspace">
 <div class="center"><div class="section-kicker">مساحة العمل</div><h2>حوّل نتائج البحث إلى قاعدة منافسين</h2><p class="section-lead">سجّل ما وجدته مع رابط المصدر. تحفظ البيانات محليًا في هذا المتصفح فقط.</p></div>
 <div class="workspace-stats" id="stats"></div>
@@ -49,5 +60,7 @@
 <section class="final-cta"><div class="section-kicker">ابدأ بوضوح أكبر</div><h2>لا تبنِ استراتيجيتك على التخمين.</h2><p>ابدأ بتحديد منتجك، ثم ابنِ فهمك للمنافسة خطوة بخطوة.</p><a class="btn primary" href="#search">ابدأ التجربة <span>←</span></a></section>
 </main>
 <footer><a class="brand" href="#"><span class="brand-icon">M</span><span>Market<span class="gold">Scope</span></span></a><span>ذكاء المنافسين للتجارة الإلكترونية</span><span>© 2026 MarketScope</span></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="app.js"></script>
+<script src="auth.js"></script>
 </body></html>
