@@ -32,6 +32,18 @@
 <p id="authMessage" class="account-message" role="status" aria-live="polite">أنشئ حسابًا واحدًا لتبدأ فترة التجربة المجانية.</p>
 </form>
 <div id="accountStatus" class="account-status" hidden><b id="accountEmail"></b><p id="trialStatus"></p><button class="btn secondary" id="logoutBtn" type="button">تسجيل الخروج</button></div>
+<div id="paymentPanel" class="payment-panel" hidden>
+<h3>تفعيل الاشتراك السنوي</h3>
+<div class="annual-price"><strong>1,500 دج</strong><span>لمدة 12 شهرًا</span></div>
+<p>حوّل المبلغ عبر بريدي موب إلى بيانات CCP التالية، ثم أدخل مرجع العملية لإرسال طلب التفعيل.</p>
+<div class="ccp-details"><div><small>رقم CCP</small><b dir="ltr">00799999001958984367</b><button type="button" id="copyCcp" class="copy-btn">نسخ الرقم</button></div><div><small>اسم المستفيد</small><b>Boudanaberrabeh</b></div></div>
+<form id="paymentForm">
+<label>مرجع التحويل / رقم العملية<input id="paymentReference" required maxlength="100" placeholder="أدخل مرجع العملية كما يظهر في التطبيق"></label>
+<button class="btn primary" id="paymentSubmit" type="submit">إرسال طلب التفعيل</button>
+<p id="paymentMessage" class="account-message" role="status" aria-live="polite">لا ترسل طلبًا قبل إتمام التحويل.</p>
+</form>
+<div id="paymentHistory" class="payment-history"></div>
+</div>
 </div></section>
 <section class="workspace section" id="workspace">
 <div class="center"><div class="section-kicker">مساحة العمل</div><h2>حوّل نتائج البحث إلى قاعدة منافسين</h2><p class="section-lead">سجّل ما وجدته مع رابط المصدر. تُحفظ بياناتك سحابيًا في حسابك ويمكنك الوصول إليها بعد تسجيل الدخول من أجهزتك.</p></div>
