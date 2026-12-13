@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1020"><title>إدارة MarketScope</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1020;color:#edf2ff;font-family:Arial,sans-serif;padding:24px}
+main{max-width:1100px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+h1{font-size:25px;margin:8px 0}.muted{color:#9ba9c4}.panel{background:#121c31;border:1px solid #263550;border-radius:14px;padding:18px;margin:18px 0}
+button{border:0;border-radius:8px;padding:10px 14px;cursor:pointer;font-weight:bold;background:#d7a94b;color:#111827}
+button.secondary{background:#263550;color:#edf2ff}button:disabled{opacity:.5;cursor:not-allowed}
+input{background:#0b1426;border:1px solid #34445f;color:white;padding:12px;border-radius:8px;width:100%;margin:8px 0}
+table{width:100%;border-collapse:collapse;min-width:720px}th,td{text-align:right;padding:12px;border-bottom:1px solid #293852;font-size:14px}
+.table-wrap{overflow:auto}.status{padding:4px 8px;border-radius:20px;background:#263550}.ok{color:#8be0ad}.bad{color:#ffb4a9}
+.hidden{display:none}.msg{padding:10px 0;color:#f3c96a;white-space:pre-wrap}.stats{display:flex;gap:12px;flex-wrap:wrap}.stat{background:#0b1426;padding:14px;border-radius:10px;min-width:150px}.stat b{display:block;font-size:24px;margin-top:6px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}.small{font-size:12px}
+</style></head>
+<body><main>
+<div class="top"><div><div class="muted">MARKETSCOPE / ADMIN</div><h1>لوحة إدارة MarketScope</h1><div class="muted">إدارة العملاء وطلبات الاشتراك</div></div><button id="logout" class="secondary hidden">تسجيل الخروج</button></div>
+<section id="loginBox" class="panel"><h2>دخول الإدارة</h2><p class="muted">استخدم حساب المالك الذي مُنح صلاحية admin في Supabase.</p>
+<form id="loginForm"><input id="email" type="email" required placeholder="البريد الإلكتروني"><input id="password" type="password" required placeholder="كلمة المرور"><button>تسجيل الدخول</button></form><div id="loginMsg" class="msg"></div></section>
+<section id="dashboard" class="hidden">
+<div class="panel"><div class="stats"><div class="stat">إجمالي العملاء<b id="customerCount">—</b></div><div class="stat">طلبات قيد المراجعة<b id="pendingCount">—</b></div><div class="stat">اشتراكات نشطة<b id="activeCount">—</b></div></div><div id="dashMsg" class="msg"></div></div>
+<div class="panel"><h2>طلبات الدفع</h2><p class="muted small">تحقق من وصول التحويل في بريدي موب قبل تأكيده هنا.</p><div class="table-wrap"><table><thead><tr><th>البريد</th><th>المبلغ</th><th>مرجع التحويل</th><th>التاريخ</th><th>الحالة</th><th>الإجراء</th></tr></thead><tbody id="paymentsBody"></tbody></table></div></div>
+<div class="panel"><h2>العملاء</h2><div class="table-wrap"><table><thead><tr><th>البريد</th><th>حالة الحساب</th><th>نهاية التجربة</th><th>نهاية الاشتراك</th></tr></thead><tbody id="customersBody"></tbody></table></div></div>
+</section></main>
+<script src="admin.js"></script></body></html>
