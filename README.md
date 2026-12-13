@@ -11,13 +11,14 @@ Arabic-first competitor research workspace for the Algerian ecommerce market.
 
 ## Important product limitations
 - MarketScope does not scrape websites, verify offers, or retrieve live prices automatically. Users review public sources and enter competitor information themselves.
-- Payment collection and automatic subscription activation are not integrated yet. Payment requests require a separate trusted server-side payment verification workflow.
+- Annual subscription: 1,500 DZD, requested through BaridiMob/CCP with manual payment verification before activation. The frontend cannot activate subscriptions or mark payments confirmed.
 - This is a static GitHub Pages frontend backed by Supabase. Never put Supabase service-role keys or payment-provider secrets in this repository.
 
 ## Supabase setup
 1. Create the Supabase project and keep the public publishable key in `auth.js`.
 2. In Supabase Authentication > Providers > Email, turn off **Confirm email** if signup should create a session immediately.
-3. Run `supabase/marketscope_schema.sql` in the Supabase SQL Editor. This creates the cloud competitors table and RLS policies that restrict reads/writes to the signed-in user's active trial or subscription.
+3. Run `supabase/marketscope_schema.sql` in the Supabase SQL Editor.
+4. Run `supabase/payment_setup.sql` in the Supabase SQL Editor to create the RLS-protected payment request table. This creates the cloud competitors table and RLS policies that restrict reads/writes to the signed-in user's active trial or subscription.
 4. Ensure the existing `profiles` table, signup trigger, and profile-read policy are installed. New auth users must receive a profile with a seven-day trial.
 5. In Authentication > URL Configuration, set the Site URL to the GitHub Pages URL and add it to Redirect URLs.
 
