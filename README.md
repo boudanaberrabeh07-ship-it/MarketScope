@@ -1,19 +1,28 @@
 # MarketScope — Algeria
 
-Arabic-first competitor research workspace focused on the Algerian ecommerce market.
+Arabic-first competitor research workspace for the Algerian ecommerce market.
 
-## Current MVP
-- Search shortcuts for general web results and public pages indexed from Ouedkniss, Facebook, and Instagram.
-- Manual competitor capture: store name, source URL, wilaya, price in DZD, offer, notes, and capture timestamp.
-- Local dashboard with competitor count, recorded-price count, average recorded price, and represented wilayas.
-- Filter by wilaya and export captured records to CSV.
-- Data is stored in the current browser using localStorage. It is not synchronized between devices.
+## Features
+- Search shortcuts for public web results and pages indexed from Ouedkniss, Facebook, and Instagram.
+- Email/password authentication through Supabase.
+- Seven-day trial status read from the user's Supabase profile.
+- Competitor records stored in Supabase and isolated per account with Row Level Security (RLS).
+- Wilaya filtering, dashboard statistics, and CSV export.
 
-## Data integrity
-This version does **not** scrape websites, verify offers, or retrieve live prices automatically. Search shortcuts open public search results; the user reviews each result and records verified details. Each record retains its source URL and capture date. Do not treat missing prices as zero or manually entered data as independently verified.
+## Important product limitations
+- MarketScope does not scrape websites, verify offers, or retrieve live prices automatically. Users review public sources and enter competitor information themselves.
+- Payment collection and automatic subscription activation are not integrated yet. Payment requests require a separate trusted server-side payment verification workflow.
+- This is a static GitHub Pages frontend backed by Supabase. Never put Supabase service-role keys or payment-provider secrets in this repository.
+
+## Supabase setup
+1. Create the Supabase project and keep the public publishable key in `auth.js`.
+2. In Supabase Authentication > Providers > Email, turn off **Confirm email** if signup should create a session immediately.
+3. Run `supabase/marketscope_schema.sql` in the Supabase SQL Editor. This creates the cloud competitors table and RLS policies that restrict reads/writes to the signed-in user's active trial or subscription.
+4. Ensure the existing `profiles` table, signup trigger, and profile-read policy are installed. New auth users must receive a profile with a seven-day trial.
+5. In Authentication > URL Configuration, set the Site URL to the GitHub Pages URL and add it to Redirect URLs.
 
 ## Run / deploy
-Open `index.html` or publish the repository with GitHub Pages.
+The site is published through GitHub Pages. Open `index.html` locally for a basic static preview, but authentication and cloud storage require the configured Supabase project.
 
-## Next engineering phase
-Add a server-side ingestion layer using permitted APIs or licensed sources, deduplication and entity matching, periodic price snapshots, user accounts, and cloud persistence. A static GitHub Pages site cannot securely hold API secrets or reliably bypass third-party CORS restrictions.
+## Data integrity
+Search shortcuts only open public search results. Each saved record contains user-entered details, its source URL, and capture timestamp. Do not treat manually entered values as independently verified.
